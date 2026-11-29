@@ -18,11 +18,10 @@ import numpy as np
 import pandas as pd
 
 from atlas.download import ROOT
-from atlas.saa import read_sheet_wide, to_long
+from atlas.saa import SAA_ZIP, read_sheet_wide, to_long
 from atlas.weather import harvest_year_windows
 
 PROC = ROOT / "data" / "processed"
-SAA_ZIP = ROOT / "data" / "raw" / "agreste_saa" / "SAA-SeriesLongues-2010-2025_DonneesProvisoires-DepartementalesRegionales.zip"
 _spec = importlib.util.spec_from_file_location("panel", ROOT / "scripts" / "09_build_panel.py")
 panel_mod = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(panel_mod)

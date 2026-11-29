@@ -100,6 +100,8 @@ uv run python scripts/26_tables_memoire.py                        # chiffres et 
 uv run python scripts/46_verifier_chiffres_memoire.py              # contrôle des chiffres du mémoire (macros et chiffres en dur)
 (cd memoire && latexmk -pdf main.tex)                             # compilation du mémoire
 uv run pytest
+# Nouvelle version de la SAA (par exemple définitive) : comparer avant de basculer, voir data/raw/agreste_saa/README.md
+# uv run python scripts/49_comparer_saa.py <ancien.zip> <nouveau.zip>
 ```
 
 | Dossier | Contenu | Règle |

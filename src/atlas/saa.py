@@ -14,7 +14,12 @@ from pathlib import Path
 
 import pandas as pd
 
-XLSX_DEP = "SAA_2010-2025_provisoires_donnees_departementales.xlsx"
+from atlas.download import ROOT
+
+# Fichier SAA utilisé par toute la chaîne. Au passage à la version définitive, seules cette ligne et
+# PROVISIONAL_YEARS changent (voir data/raw/agreste_saa/README.md) ; l'ancien fichier est conservé.
+SAA_ZIP = (ROOT / "data" / "raw" / "agreste_saa"
+           / "SAA-SeriesLongues-2010-2025_DonneesProvisoires-DepartementalesRegionales.zip")
 HEADER_ROW = 5  # ligne 6 du classeur (0-indexée)
 YEARS = list(range(2010, 2026))
 PROVISIONAL_YEARS = {2025}  # « Données 2025 provisoires » (données arrêtées au 30/03/2026)
@@ -33,9 +38,18 @@ def dep_code_from_label(label: str) -> str:
     return code[1:] if code.startswith("0") else code
 
 
+def departmental_xlsx(zip_path: Path) -> str:
+    """Nom du classeur départemental dans l'archive (« ..._donnees_departementales.xlsx »), quelle que soit la version."""
+    with zipfile.ZipFile(zip_path) as z:
+        names = [n for n in z.namelist() if n.lower().endswith("donnees_departementales.xlsx")]
+    if len(names) != 1:
+        raise RuntimeError(f"classeur départemental introuvable ou ambigu dans {zip_path.name} : {names}")
+    return names[0]
+
+
 def read_sheet_wide(zip_path: Path, sheet: str) -> pd.DataFrame:
     """Lit une feuille du classeur départemental, en texte, sans conversion de valeurs."""
-    with zipfile.ZipFile(zip_path) as z, z.open(XLSX_DEP) as f:
+    with zipfile.ZipFile(zip_path) as z, z.open(departmental_xlsx(zip_path)) as f:
         df = pd.read_excel(f, sheet_name=sheet, header=HEADER_ROW, dtype=str)
     return df.dropna(subset=["LIB_DEP"])
 

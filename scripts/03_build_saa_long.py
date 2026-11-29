@@ -2,21 +2,19 @@
 
 Usage : uv run python scripts/03_build_saa_long.py
 
-Entrée  : data/raw/agreste_saa/SAA-SeriesLongues-2010-2025_...zip (non modifié)
+Entrée  : fichier SAA désigné par atlas.saa.SAA_ZIP (non modifié)
 Sortie  : data/interim/saa_cop_departements_long.parquet
 Ce n'est pas encore le panel d'analyse : aucune sélection de culture ni de département.
 """
 
 from atlas.download import ROOT
-from atlas.saa import read_sheet_wide, to_long
+from atlas.saa import SAA_ZIP, read_sheet_wide, to_long
 
-RAW_ZIP = (ROOT / "data" / "raw" / "agreste_saa"
-           / "SAA-SeriesLongues-2010-2025_DonneesProvisoires-DepartementalesRegionales.zip")
 OUT = ROOT / "data" / "interim" / "saa_cop_departements_long.parquet"
 
 
 def main() -> None:
-    wide = read_sheet_wide(RAW_ZIP, "COP")
+    wide = read_sheet_wide(SAA_ZIP, "COP")
     long = to_long(wide)
     # Contrôles avant écriture (explicites, actifs même sous python -O).
     if long.duplicated(["dep_code", "culture_code", "annee"]).any():

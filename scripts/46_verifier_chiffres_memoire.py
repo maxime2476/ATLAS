@@ -23,7 +23,7 @@ import numpy as np
 import pandas as pd
 
 from atlas.download import ROOT
-from atlas.saa import read_sheet_wide, to_long
+from atlas.saa import SAA_ZIP, read_sheet_wide, to_long
 
 PROC = ROOT / "data" / "processed"
 TAB = ROOT / "reports" / "tables"
@@ -155,8 +155,7 @@ def intro_and_data() -> None:
     rpg = pd.read_parquet(PROC / "maize_area_cell_dep_rpg.parquet").groupby(["dep_code", "millesime"]).surf_ha.sum()
     rpg.index.names = ["dep_code", "annee"]
     grain = saa[(saa.culture_code == "18") & saa.metropole & saa.annee.between(2015, 2017)].set_index(["dep_code", "annee"]).surface_ha
-    fou = to_long(read_sheet_wide(ROOT / "data" / "raw" / "agreste_saa" /
-                                  "SAA-SeriesLongues-2010-2025_DonneesProvisoires-DepartementalesRegionales.zip", "FOU"))
+    fou = to_long(read_sheet_wide(SAA_ZIP, "FOU"))
     fodder = fou[(fou.culture_code == "06") & fou.metropole & fou.annee.between(2015, 2017)].set_index(["dep_code", "annee"]).surface_ha
     c = pd.concat([rpg.rename("rpg"), grain.rename("grain"), fodder.rename("fodder")], axis=1).fillna(0)
     c = c[c.rpg > 2000]

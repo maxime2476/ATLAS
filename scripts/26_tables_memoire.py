@@ -69,11 +69,10 @@ def data_numbers(n: dict) -> None:
 
     # Masque maïs RPG (MIS) contre la SAA : code 18 (total maïs grain et maïs semence, 16 + 17 ; la semence en fait environ 4 %
     # en 2015-2017) et maïs fourrage (feuille FOU, code 06).
-    from atlas.saa import read_sheet_wide, to_long
+    from atlas.saa import SAA_ZIP, read_sheet_wide, to_long
     area = pd.read_parquet(proc / "maize_area_cell_dep_rpg.parquet").groupby(["dep_code", "millesime"])["surf_ha"].sum()
     grain = saa[(saa.culture_code == "18") & saa.metropole & saa.annee.between(2015, 2017)].set_index(["dep_code", "annee"])["surface_ha"]
-    fou = to_long(read_sheet_wide(ROOT / "data" / "raw" / "agreste_saa" /
-                                  "SAA-SeriesLongues-2010-2025_DonneesProvisoires-DepartementalesRegionales.zip", "FOU"))
+    fou = to_long(read_sheet_wide(SAA_ZIP, "FOU"))
     fodder = fou[(fou.culture_code == "06") & fou.metropole & fou.annee.between(2015, 2017)].set_index(["dep_code", "annee"])["surface_ha"]
     for s in (grain, fodder):
         s.index.names = area.index.names

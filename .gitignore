@@ -33,6 +33,3 @@ desktop.ini
 # README téléchargés avec les commandes AppEEARS (fichiers bruts NASA, non rédigés par le projet)
 data/raw/nasa_appeears/*/README.md
 data/raw/nasa_appeears_lst/*/README.md
-
-# Brouillons locaux, non versionnés
-docs/note_recherche.md

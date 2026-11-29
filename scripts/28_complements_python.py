@@ -25,11 +25,10 @@ from sklearn.linear_model import Ridge
 
 from atlas import forecast as fc
 from atlas.download import ROOT
-from atlas.saa import read_sheet_wide, to_long
+from atlas.saa import SAA_ZIP, read_sheet_wide, to_long
 
 PROC = ROOT / "data" / "processed"
 TAB = ROOT / "reports" / "tables"
-SAA_ZIP = ROOT / "data" / "raw" / "agreste_saa" / "SAA-SeriesLongues-2010-2025_DonneesProvisoires-DepartementalesRegionales.zip"
 RELIEF = ["01", "26", "38", "39", "63", "69"]
 SEED = 123
 
