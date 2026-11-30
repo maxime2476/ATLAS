@@ -127,6 +127,16 @@ def main() -> None:
     pred.round(6).to_csv(out, index=False)
     print(f"prévision du blé 2026 enregistrée : {len(pred)} départements ; "
           f"SHA-256 {hashlib.sha256(out.read_bytes()).hexdigest()}")
+    # La prévision du test figé (specification_recoltes_futures.md, § 2) est celle de la graine SEED_FIGEE. Son fichier,
+    # enregistré avant le changement de toutes les graines en 123, n'est jamais réécrit : on vérifie que le code le redonne.
+    rf_fige = RandomForestRegressor(n_estimators=500, min_samples_leaf=10, max_features=1 / 3, random_state=fc.SEED_FIGEE,
+                                    n_jobs=-1)
+    rf_b0_fige = b0_te + rf_fige.fit(xtr, resid, sample_weight=w).predict(xte)
+    pre = pd.read_csv(TAB / "phase7_p4_prevision_ble_2026_preenregistree.csv", dtype={"dep_code": str}).set_index("dep_code")
+    ecart = np.abs(pre.loc[test.dep_code, "RF_B0"].to_numpy() - rf_b0_fige).max()
+    if ecart > 1e-6:
+        raise SystemExit(f"la prévision pré-enregistrée ne se reproduit pas avec SEED_FIGEE (écart {ecart:.2e})")
+    print(f"prévision pré-enregistrée reproduite avec SEED_FIGEE (écart maximal {ecart:.1e})")
 
 
 if __name__ == "__main__":

@@ -79,8 +79,8 @@ Rscript R/27_q1_sol_eau.R                                         # volumes, val
 Rscript R/28_q1_cv3_saa.R                                          # taille du CV3, signatures d'imputation SAA
 uv run python scripts/01_download_raw.py --sim-years 2026 --conjoncture-2026   # météo 2026, estimations Agreste au 1er octobre 2026
 uv run python scripts/40_recolte_2026.py                          # panel 2026 (provisoire), prévision figée du blé 2026
-# reports/tables/phase7_p4_prevision_ble_2026_preenregistree.csv n'est produit par aucun script : c'est l'archive de la
-# prévision enregistrée la première (graine d'origine), à conserver telle quelle pour le test figé.
+# reports/tables/phase7_p4_prevision_ble_2026_preenregistree.csv n'est jamais réécrit : c'est la prévision du test figé
+# (graine SEED_FIGEE), enregistrée la première ; le script 40 vérifie qu'il la redonne à 1e-6 près.
 Rscript R/29_q1_chaleur_statut_2026.R                                     # chaleur moyenne, statut, récolte 2026
 uv run --with playwright==1.63.0 python scripts/41_drias_eau.py commander    # 68 commandes DRIAS-Eau (compte personnel)
 uv run --with playwright==1.63.0 python scripts/41_drias_eau.py telecharger
@@ -89,6 +89,7 @@ uv run python scripts/48_partage_saa.py                           # rendements d
 Rscript R/32_q1_partage.R                                         # A1 selon le mode de calcul, rendement total, fourrage (~10 s)
 Rscript R/33_tailles_temporelles.R                                # taille du cluster par année, à deux dimensions et de Driscoll-Kraay (~1 min)
 Rscript R/34_q1_cr2_wcu.R                                         # H1 sous CR2 (ddl de Bell-McCaffrey) et bootstrap non restreint, avec leur taille (~20 s)
+Rscript R/35_test_recoltes_futures.R                              # test figé du maïs sur 2026-2030 (en attente des récoltes définitives)
 # projections DRIAS (compte personnel ; DRIAS_LOGIN et DRIAS_PASSWORD dans .env ; Chromium : playwright install chromium)
 uv run --with playwright==1.63.0 python scripts/37_drias_telechargement.py commander     # 34 commandes (~1 h 15)
 uv run --with playwright==1.63.0 python scripts/37_drias_telechargement.py fenetres      # fenêtres TRACC par modèle

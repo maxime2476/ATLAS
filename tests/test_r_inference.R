@@ -278,5 +278,25 @@ local({
         abs(wr$wald / Q0 - 1) < 1e-8, sprintf("Wald %.6f, Q %.6f", wr$wald, Q0))
 })
 
+# =====================================================================================================
+# 6. Test figé des récoltes futures (R/35) : répétition à blanc sur une fenêtre passée de 5 années
+# =====================================================================================================
+if (!file.exists(mais_path)) {
+  cat("[SAUT] 6 : panel maïs absent (", mais_path, ")\n")
+} else {
+  load_fns("R/35_test_recoltes_futures.R", c("DEPARTEMENTS", "derangements", "test_nouvelles_annees"))
+  check("6 dérangements de 5 années : 44, sans point fixe",
+        length(derangements(2019:2023)) == 44 && all(vapply(derangements(2019:2023), function(q) all(q != 2019:2023), logical(1))))
+  r6 <- test_nouvelles_annees(d, 2019:2023, B = 999)
+  regle <- if (r6$dd32_moyen < 2) "non informatif" else if (r6$beta > 0 && r6$p_wcr_droite < 0.05 && r6$taille_placebo <= 0.10)
+    "H1 confirmée" else "H1 non confirmée"
+  check("6 test 2019-2023 : 17 départements, 44 placebos, statut conforme à la règle",
+        r6$n_departements == 17 && r6$n_placebos == 44 && r6$statut == regle,
+        sprintf("beta %.4f, p %.3f, taille %.3f, %s", r6$beta, r6$p_wcr_droite, r6$taille_placebo, r6$statut))
+  check("6 beta du test = beta de fixest sur la même fenêtre",
+        abs(r6$beta - coef(feols(ecart_log ~ dd_32_ja + swi_ja | dep_code + annee, subset(d, annee %in% 2019:2023),
+                                 weights = ~surface_ref_ha))[["dd_32_ja"]]) < 1e-10)
+}
+
 cat(sprintf("\n%s : %d échec(s)\n", if (n_fail == 0) "SUCCÈS" else "ÉCHEC", n_fail))
 quit(status = if (n_fail == 0) 0 else 1)
