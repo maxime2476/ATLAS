@@ -518,73 +518,82 @@ C_deviations.tex,"double machine learning within 15\,\%",règle de lecture du DM
 07_maize.tex,,,,,C,118.0,17,compte du plan (contrôlé en partie B),"17, 32\,$^{ }$C, July--August, area weights, 17 departments, with 2003). Coef"
 07_maize.tex,,,,,C,118.0,2003,année ou période,"--August, area weights, 17 departments, with 2003). Coefficients with a 30\,$^{"
 07_maize.tex,,,,,C,118.0,30,"constante de conception, unité ou ordinal","departments, with 2003). Coefficients with a 30\,$^{ }$C threshold are smalle"
-07_maize.tex,,,,,C,144.0,2000,année ou période,The divergence is concentrated in 2000--2009 ($ $ with the maize mas
-07_maize.tex,,,,,C,144.0,2009,année ou période,"The divergence is concentrated in 2000--2009 ($ $ with the maize mask, $ $"
-07_maize.tex,,,,,C,144.0,2003,année ou période,"ea) and persists in that decade even without 2003. On 2010--2025, department-wi"
-07_maize.tex,,,,,C,144.0,2010,année ou période,"ersists in that decade even without 2003. On 2010--2025, department-wide weathe"
-07_maize.tex,,,,,C,144.0,2025,année ou période,"s in that decade even without 2003. On 2010--2025, department-wide weather gives"
-07_maize.tex,,,,,C,148.0,2008,année ou période,he mask is not the cause.} A mask drawn from 2008 blocks gives almost the same
-07_maize.tex,,,,,C,148.0,2015,année ou période,blocks gives almost the same exposure as the 2015--2017 mask and the same estim
-07_maize.tex,,,,,C,148.0,2017,année ou période,gives almost the same exposure as the 2015--2017 mask and the same estimate.
-07_maize.tex,,,,,C,150.0,8,"constante de conception, unité ou ordinal","perature of July--August, averaged over each 8~km cell and then weighted by"
-07_maize.tex,,,,,C,150.0,8,"constante de conception, unité ou ordinal","by maize area as for degree-days, from MODIS 8-day composites starting in Ju"
-07_maize.tex,,,,,C,150.0,3,"constante de conception, unité ou ordinal",starting in July--August (so covering about 3 July to 4 September)   (added
-07_maize.tex,,,,,C,150.0,4,"constante de conception, unité ou ordinal",in July--August (so covering about 3 July to 4 September)   (added later; pr
-07_maize.tex,,,,,C,151.0,2003,année ou période,{The department-wide measure understates the 2003 heat where maize grows in dep
-07_maize.tex,,,,,C,151.0,2003,année ou période,nd department-wide weather understates their 2003 heat by up to  {} degree-days
-07_maize.tex,,,,,C,151.0,2003,année ou période,"up to  {} degree-days ( ). This is shown for 2003 only, while the divergence pe"
-07_maize.tex,,,,,C,151.0,2000,année ou période,"2003 only, while the divergence persists on 2000--2009 without 2003. An error"
-07_maize.tex,,,,,C,151.0,2009,année ou période,"only, while the divergence persists on 2000--2009 without 2003. An error that s"
-07_maize.tex,,,,,C,151.0,2003,année ou période,he divergence persists on 2000--2009 without 2003. An error that scaled heat by
-07_maize.tex,,,,,C,153.0,2000,année ou période,"plan}, which I wrote before any estimate on 2000--2009 (no independent record"
-07_maize.tex,,,,,C,153.0,2009,année ou période,", which I wrote before any estimate on 2000--2009 (no independent record dates"
-07_maize.tex,,,,,C,154.0,6,"constante de conception, unité ou ordinal","was written, the only known estimate (phase 6, 2010--2025) used department-w"
-07_maize.tex,,,,,C,154.0,2010,année ou période,"s written, the only known estimate (phase 6, 2010--2025) used department-wide w"
-07_maize.tex,,,,,C,154.0,2025,année ou période,"ten, the only known estimate (phase 6, 2010--2025) used department-wide weather"
-07_maize.tex,,,,,C,156.0,2010,année ou période,"de weather gives a stronger association over 2010--2025, and the altitude patte"
-07_maize.tex,,,,,C,156.0,2025,année ou période,"ther gives a stronger association over 2010--2025, and the altitude pattern was"
-07_maize.tex,,,,,C,158.0,2003,année ou période,"e machine learning, the linear prediction of 2003), so the net direction of the"
-07_maize.tex,,,,,C,172.0,2012,année ou période,"al database (BNPE), summed by department for 2012--2023, allow a check of the f"
-07_maize.tex,,,,,C,172.0,2023,année ou période,"abase (BNPE), summed by department for 2012--2023, allow a check of the first li"
-07_maize.tex,,,,,C,172.0,32,"constante de conception, unité ou ordinal","s) but not detectably with degree-days above 32\,$^{ }$C ( \,\"
-07_maize.tex,,,,,C,177.0,17,compte du plan (contrôlé en partie B),"ted by the bootstrap by year ($p =  $). With 17 departments, the data cannot"
-07_maize.tex,,,,,C,182.0,2010,année ou période,"aize harvested as silage (one-sided $p =  $, 2010--2025 only) moves detectably"
-07_maize.tex,,,,,C,182.0,2025,année ou période,"arvested as silage (one-sided $p =  $, 2010--2025 only) moves detectably with h"
-07_maize.tex,,,,,C,189.0,1,"constante de conception, unité ou ordinal","ield}    [e^{  \,(  -  {department mean})} - 1 ],"
-07_maize.tex,,,,,C,191.0,2003,année ou période,"choice; applied to the irrigated yield, the 2003 figure would be about  \,\"
-07_maize.tex,,,,,C,196.0,17,compte du plan (contrôlé en partie B),"n associated with irrigation in hot summers (17 departments, descriptive)}"
-07_maize.tex,,,,,C,201.0,32,"constante de conception, unité ou ordinal",mal'': area-weighted mean excess of $ {DD}_{>32}$ over each department's 2000
-07_maize.tex,,,,,C,201.0,2000,année ou période,cess of $ {DD}_{>32}$ over each department's 2000--2025 mean. The range recompu
-07_maize.tex,,,,,C,201.0,2025,année ou période,f $ {DD}_{>32}$ over each department's 2000--2025 mean. The range recomputes th
-07_maize.tex,,,,,C,201.0,90,"constante de conception, unité ou ordinal","ge recomputes the value at the bounds of the 90\,\"
-07_maize.tex,,,,,C,206.0,17,compte du plan (contrôlé en partie B),"In the 17 departments, the extra produc"
-07_maize.tex,,,,,C,206.0,2003,année ou période,associated with irrigation in the summer of 2003 is worth between  {} and  {}
-07_maize.tex,,,,,C,206.0,90,"constante de conception, unité ou ordinal","rice ( {} million euros;  {} to  {} over the 90\,\"
-07_maize.tex,,,,,C,208.0,01,contrôlé (partie B),"tion. In six departments of the main sample (01, 03, 18, 63, 67, 68), grain ma"
-07_maize.tex,,,,,C,208.0,03,contrôlé (partie B),". In six departments of the main sample (01, 03, 18, 63, 67, 68), grain maize"
-07_maize.tex,,,,,C,208.0,18,contrôlé (partie B),"six departments of the main sample (01, 03, 18, 63, 67, 68), grain maize occu"
-07_maize.tex,,,,,C,208.0,63,contrôlé (partie B),"departments of the main sample (01, 03, 18, 63, 67, 68), grain maize occupied"
-07_maize.tex,,,,,C,208.0,67,compte du plan (contrôlé en partie B),"artments of the main sample (01, 03, 18, 63, 67, 68), grain maize occupied mor"
-07_maize.tex,,,,,C,208.0,68,contrôlé (partie B),"ents of the main sample (01, 03, 18, 63, 67, 68), grain maize occupied more t"
-07_maize.tex,,,,,C,208.0,2020,année ou période,more than half of the irrigated area in the 2020 agricultural census. There I
-07_maize.tex,,,,,C,208.0,3,"constante de conception, unité ou ordinal","rea. The resulting dose has a median of  ~m$^3$/ha over 2012--2023, close to"
-07_maize.tex,,,,,C,208.0,2012,année ou période,"sulting dose has a median of  ~m$^3$/ha over 2012--2023, close to the 1410~m$^3"
-07_maize.tex,,,,,C,208.0,2023,année ou période,"g dose has a median of  ~m$^3$/ha over 2012--2023, close to the 1410~m$^3$/ha re"
-07_maize.tex,,,,,C,208.0,1410,contrôlé (partie B),"of  ~m$^3$/ha over 2012--2023, close to the 1410~m$^3$/ha reported for grain m"
-07_maize.tex,,,,,C,208.0,3,"constante de conception, unité ou ordinal","^3$/ha over 2012--2023, close to the 1410~m$^3$/ha reported for grain maize"
-07_maize.tex,,,,,C,208.0,2021,année ou période,/ha reported for grain maize in Occitanie in 2021  . A plausibility rule (500 t
-07_maize.tex,,,,,C,208.0,500,"constante de conception, unité ou ordinal",in Occitanie in 2021  . A plausibility rule (500 to 3000~m$^3$/ha) excludes  {
-07_maize.tex,,,,,C,208.0,3000,contrôlé (partie B),tanie in 2021  . A plausibility rule (500 to 3000~m$^3$/ha) excludes  {} of the
-07_maize.tex,,,,,C,208.0,3,"constante de conception, unité ou ordinal",2021  . A plausibility rule (500 to 3000~m$^3$/ha) excludes  {} of the  {}
-07_maize.tex,,,,,C,208.0,2010,année ou période,oss production per cubic metre ( {} with the 2010 shares; from  {} to  {} acros
-07_maize.tex,,,,,C,208.0,3,"constante de conception, unité ou ordinal",", where the median dose over all years,  ~m$^3$/ha, lies close to the upper"
-07_maize.tex,,,,,C,208.0,0.20,contrôlé (partie B),e margin attributable to irrigation water at 0.20 to 0.28 euros per cubic metre
-07_maize.tex,,,,,C,208.0,0.28,contrôlé (partie B),attributable to irrigation water at 0.20 to 0.28 euros per cubic metre in 2012
-07_maize.tex,,,,,C,208.0,2012,année ou période,"ter at 0.20 to 0.28 euros per cubic metre in 2012--2014, before depreciation of"
-07_maize.tex,,,,,C,208.0,2014,année ou période,"0.20 to 0.28 euros per cubic metre in 2012--2014, before depreciation of equipm"
-07_maize.tex,,,,,C,208.0,1.4,contrôlé (partie B),"-2014, before depreciation of equipment, for 1.4~kg of maize per cubic metre"
-07_maize.tex,,,,,C,208.0,3,"constante de conception, unité ou ordinal","average. In hot summers the dose rises ( ~m$^3$/ha per degree-day, two-sided"
-07_maize.tex,,,,,C,208.0,17,compte du plan (contrôlé en partie B),"olumes are totals for all irrigated crops in 17 departments, in which crops l"
+07_maize.tex,,,,,C,124.0,"9,999",compte du plan (contrôlé en partie B),"nd it was fixed before this computation with 9,999 draws; but the review had alr"
+07_maize.tex,,,,,C,126.0,0,"constante de conception, unité ou ordinal","rainfall.} With growing degree-days between 0 and 32\,$^{ }$C and July--Aug"
+07_maize.tex,,,,,C,126.0,32,"constante de conception, unité ou ordinal","all.} With growing degree-days between 0 and 32\,$^{ }$C and July--August pre"
+07_maize.tex,,,,,C,140.0,100,"constante de conception, unité ou ordinal","Model A1 unless stated. ``Change vs A1'': $100\,(  /  _{A1} - 1)$. ``$p$ boo"
+07_maize.tex,,,,,C,140.0,1,"constante de conception, unité ou ordinal","tated. ``Change vs A1'': $100\,(  /  _{A1} - 1)$. ``$p$ boot.\ one-sided'':"
+07_maize.tex,,,,,C,140.0,"9,999",compte du plan (contrôlé en partie B),": restricted wild cluster bootstrap by year, 9,999 draws; for double machine lea"
+07_maize.tex,,,,,C,140.0,50,compte du plan (contrôlé en partie B),"ne learning, twice the median $p$-value over 50 splits of the years into five"
+07_maize.tex,,,,,C,140.0,2012,année ou période,"weighted by declared irrigation withdrawals (2012--2023), or restricted to cell"
+07_maize.tex,,,,,C,140.0,2023,année ou période,"ed by declared irrigation withdrawals (2012--2023), or restricted to cells belo"
+07_maize.tex,,,,,C,165.0,2000,année ou période,The divergence is concentrated in 2000--2009 ($ $ with the maize mas
+07_maize.tex,,,,,C,165.0,2009,année ou période,"The divergence is concentrated in 2000--2009 ($ $ with the maize mask, $ $"
+07_maize.tex,,,,,C,165.0,2003,année ou période,"ea) and persists in that decade even without 2003. On 2010--2025, department-wi"
+07_maize.tex,,,,,C,165.0,2010,année ou période,"ersists in that decade even without 2003. On 2010--2025, department-wide weathe"
+07_maize.tex,,,,,C,165.0,2025,année ou période,"s in that decade even without 2003. On 2010--2025, department-wide weather gives"
+07_maize.tex,,,,,C,169.0,2008,année ou période,he mask is not the cause.} A mask drawn from 2008 blocks gives almost the same
+07_maize.tex,,,,,C,169.0,2015,année ou période,blocks gives almost the same exposure as the 2015--2017 mask and the same estim
+07_maize.tex,,,,,C,169.0,2017,année ou période,gives almost the same exposure as the 2015--2017 mask and the same estimate.
+07_maize.tex,,,,,C,171.0,8,"constante de conception, unité ou ordinal","perature of July--August, averaged over each 8~km cell and then weighted by"
+07_maize.tex,,,,,C,171.0,8,"constante de conception, unité ou ordinal","by maize area as for degree-days, from MODIS 8-day composites starting in Ju"
+07_maize.tex,,,,,C,171.0,3,"constante de conception, unité ou ordinal",starting in July--August (so covering about 3 July to 4 September)   (added
+07_maize.tex,,,,,C,171.0,4,"constante de conception, unité ou ordinal",in July--August (so covering about 3 July to 4 September)   (added later; pr
+07_maize.tex,,,,,C,172.0,2003,année ou période,{The department-wide measure understates the 2003 heat where maize grows in dep
+07_maize.tex,,,,,C,172.0,2003,année ou période,nd department-wide weather understates their 2003 heat by up to  {} degree-days
+07_maize.tex,,,,,C,172.0,2003,année ou période,"up to  {} degree-days ( ). This is shown for 2003 only, while the divergence pe"
+07_maize.tex,,,,,C,172.0,2000,année ou période,"2003 only, while the divergence persists on 2000--2009 without 2003. An error"
+07_maize.tex,,,,,C,172.0,2009,année ou période,"only, while the divergence persists on 2000--2009 without 2003. An error that s"
+07_maize.tex,,,,,C,172.0,2003,année ou période,he divergence persists on 2000--2009 without 2003. An error that scaled heat by
+07_maize.tex,,,,,C,174.0,2000,année ou période,"plan}, which I wrote before any estimate on 2000--2009 (no independent record"
+07_maize.tex,,,,,C,174.0,2009,année ou période,", which I wrote before any estimate on 2000--2009 (no independent record dates"
+07_maize.tex,,,,,C,175.0,6,"constante de conception, unité ou ordinal","was written, the only known estimate (phase 6, 2010--2025) used department-w"
+07_maize.tex,,,,,C,175.0,2010,année ou période,"s written, the only known estimate (phase 6, 2010--2025) used department-wide w"
+07_maize.tex,,,,,C,175.0,2025,année ou période,"ten, the only known estimate (phase 6, 2010--2025) used department-wide weather"
+07_maize.tex,,,,,C,177.0,2010,année ou période,"de weather gives a stronger association over 2010--2025, and the altitude patte"
+07_maize.tex,,,,,C,177.0,2025,année ou période,"ther gives a stronger association over 2010--2025, and the altitude pattern was"
+07_maize.tex,,,,,C,179.0,2003,année ou période,"e machine learning, the linear prediction of 2003), so the net direction of the"
+07_maize.tex,,,,,C,193.0,2012,année ou période,"al database (BNPE), summed by department for 2012--2023, allow a check of the f"
+07_maize.tex,,,,,C,193.0,2023,année ou période,"abase (BNPE), summed by department for 2012--2023, allow a check of the first li"
+07_maize.tex,,,,,C,193.0,32,"constante de conception, unité ou ordinal","s) but not detectably with degree-days above 32\,$^{ }$C ( \,\"
+07_maize.tex,,,,,C,198.0,17,compte du plan (contrôlé en partie B),"ted by the bootstrap by year ($p =  $). With 17 departments, the data cannot"
+07_maize.tex,,,,,C,203.0,2010,année ou période,"aize harvested as silage (one-sided $p =  $, 2010--2025 only) moves detectably"
+07_maize.tex,,,,,C,203.0,2025,année ou période,"arvested as silage (one-sided $p =  $, 2010--2025 only) moves detectably with h"
+07_maize.tex,,,,,C,210.0,1,"constante de conception, unité ou ordinal","ield}    [e^{  \,(  -  {department mean})} - 1 ],"
+07_maize.tex,,,,,C,212.0,2003,année ou période,"choice; applied to the irrigated yield, the 2003 figure would be about  \,\"
+07_maize.tex,,,,,C,217.0,17,compte du plan (contrôlé en partie B),"n associated with irrigation in hot summers (17 departments, descriptive)}"
+07_maize.tex,,,,,C,222.0,32,"constante de conception, unité ou ordinal",mal'': area-weighted mean excess of $ {DD}_{>32}$ over each department's 2000
+07_maize.tex,,,,,C,222.0,2000,année ou période,cess of $ {DD}_{>32}$ over each department's 2000--2025 mean. The range recompu
+07_maize.tex,,,,,C,222.0,2025,année ou période,f $ {DD}_{>32}$ over each department's 2000--2025 mean. The range recomputes th
+07_maize.tex,,,,,C,222.0,90,"constante de conception, unité ou ordinal","ge recomputes the value at the bounds of the 90\,\"
+07_maize.tex,,,,,C,227.0,17,compte du plan (contrôlé en partie B),"In the 17 departments, the extra produc"
+07_maize.tex,,,,,C,227.0,2003,année ou période,associated with irrigation in the summer of 2003 is worth between  {} and  {}
+07_maize.tex,,,,,C,227.0,90,"constante de conception, unité ou ordinal","rice ( {} million euros;  {} to  {} over the 90\,\"
+07_maize.tex,,,,,C,229.0,01,contrôlé (partie B),"tion. In six departments of the main sample (01, 03, 18, 63, 67, 68), grain ma"
+07_maize.tex,,,,,C,229.0,03,contrôlé (partie B),". In six departments of the main sample (01, 03, 18, 63, 67, 68), grain maize"
+07_maize.tex,,,,,C,229.0,18,contrôlé (partie B),"six departments of the main sample (01, 03, 18, 63, 67, 68), grain maize occu"
+07_maize.tex,,,,,C,229.0,63,contrôlé (partie B),"departments of the main sample (01, 03, 18, 63, 67, 68), grain maize occupied"
+07_maize.tex,,,,,C,229.0,67,compte du plan (contrôlé en partie B),"artments of the main sample (01, 03, 18, 63, 67, 68), grain maize occupied mor"
+07_maize.tex,,,,,C,229.0,68,contrôlé (partie B),"ents of the main sample (01, 03, 18, 63, 67, 68), grain maize occupied more t"
+07_maize.tex,,,,,C,229.0,2020,année ou période,more than half of the irrigated area in the 2020 agricultural census. There I
+07_maize.tex,,,,,C,229.0,3,"constante de conception, unité ou ordinal","rea. The resulting dose has a median of  ~m$^3$/ha over 2012--2023, close to"
+07_maize.tex,,,,,C,229.0,2012,année ou période,"sulting dose has a median of  ~m$^3$/ha over 2012--2023, close to the 1410~m$^3"
+07_maize.tex,,,,,C,229.0,2023,année ou période,"g dose has a median of  ~m$^3$/ha over 2012--2023, close to the 1410~m$^3$/ha re"
+07_maize.tex,,,,,C,229.0,1410,contrôlé (partie B),"of  ~m$^3$/ha over 2012--2023, close to the 1410~m$^3$/ha reported for grain m"
+07_maize.tex,,,,,C,229.0,3,"constante de conception, unité ou ordinal","^3$/ha over 2012--2023, close to the 1410~m$^3$/ha reported for grain maize"
+07_maize.tex,,,,,C,229.0,2021,année ou période,/ha reported for grain maize in Occitanie in 2021  . A plausibility rule (500 t
+07_maize.tex,,,,,C,229.0,500,"constante de conception, unité ou ordinal",in Occitanie in 2021  . A plausibility rule (500 to 3000~m$^3$/ha) excludes  {
+07_maize.tex,,,,,C,229.0,3000,contrôlé (partie B),tanie in 2021  . A plausibility rule (500 to 3000~m$^3$/ha) excludes  {} of the
+07_maize.tex,,,,,C,229.0,3,"constante de conception, unité ou ordinal",2021  . A plausibility rule (500 to 3000~m$^3$/ha) excludes  {} of the  {}
+07_maize.tex,,,,,C,229.0,2010,année ou période,oss production per cubic metre ( {} with the 2010 shares; from  {} to  {} acros
+07_maize.tex,,,,,C,229.0,3,"constante de conception, unité ou ordinal",", where the median dose over all years,  ~m$^3$/ha, lies close to the upper"
+07_maize.tex,,,,,C,229.0,0.20,contrôlé (partie B),e margin attributable to irrigation water at 0.20 to 0.28 euros per cubic metre
+07_maize.tex,,,,,C,229.0,0.28,contrôlé (partie B),attributable to irrigation water at 0.20 to 0.28 euros per cubic metre in 2012
+07_maize.tex,,,,,C,229.0,2012,année ou période,"ter at 0.20 to 0.28 euros per cubic metre in 2012--2014, before depreciation of"
+07_maize.tex,,,,,C,229.0,2014,année ou période,"0.20 to 0.28 euros per cubic metre in 2012--2014, before depreciation of equipm"
+07_maize.tex,,,,,C,229.0,1.4,contrôlé (partie B),"-2014, before depreciation of equipment, for 1.4~kg of maize per cubic metre"
+07_maize.tex,,,,,C,229.0,3,"constante de conception, unité ou ordinal","average. In hot summers the dose rises ( ~m$^3$/ha per degree-day, two-sided"
+07_maize.tex,,,,,C,229.0,17,compte du plan (contrôlé en partie B),"olumes are totals for all irrigated crops in 17 departments, in which crops l"
 08_wheat.tex,,,,,C,1.0,1959,année ou période,"{Results: soft wheat, 1959--2025}"
 08_wheat.tex,,,,,C,1.0,2025,année ou période,"{Results: soft wheat, 1959--2025}"
 08_wheat.tex,,,,,C,4.0,2010,année ou période,"them in two steps: the original analysis on 2010--2025, then the extension to"
@@ -811,48 +820,52 @@ C_deviations.tex,,,,,C,38.0,4,"constante de conception, unité ou ordinal",4 bis
 C_deviations.tex,,,,,C,39.0,4,"constante de conception, unité ou ordinal",4 bis & Size and power of the c
 C_deviations.tex,,,,,C,39.0,2026,année ou période,lopes by quality status; a first look at the 2026 harvest from early estimates
 C_deviations.tex,,,,,C,40.0,4,"constante de conception, unité ou ordinal",4 bis & Leverage of each year w
-C_deviations.tex,,,,,C,41.0,4,"constante de conception, unité ou ordinal",4 bis & H1 under CR2 with Bell-
-C_deviations.tex,,,,,C,41.0,5,"constante de conception, unité ou ordinal","main test & Added later; neither rejects at 5\,\"
-C_deviations.tex,,,,,C,42.0,4,"constante de conception, unité ou ordinal",4 bis & Exploratory estimates b
-C_deviations.tex,,,,,C,42.0,2003,année ou période,titude comparison; residual autocorrelation; 2003 linearity check & Added later
-C_deviations.tex,,,,,C,43.0,4,"constante de conception, unité ou ordinal","4, 4 bis, 6 & Bootstrap module m"
-C_deviations.tex,,,,,C,43.0,4,"constante de conception, unité ou ordinal","4, 4 bis, 6 & Bootstrap module mad"
-C_deviations.tex,,,,,C,43.0,6,"constante de conception, unité ou ordinal","4, 4 bis, 6 & Bootstrap module made to dr"
-C_deviations.tex,,,,,C,43.0,10,"constante de conception, unité ou ordinal",e is restored) and to demean with tolerance $10^{-12}$; placebo sizes and pow
-C_deviations.tex,,,,,C,43.0,12,"constante de conception, unité ou ordinal",restored) and to demean with tolerance $10^{-12}$; placebo sizes and powers r
-C_deviations.tex,,,,,C,44.0,5,"constante de conception, unité ou ordinal","5, 6, 4 bis & Forecast compariso"
-C_deviations.tex,,,,,C,44.0,6,"constante de conception, unité ou ordinal","5, 6, 4 bis & Forecast comparisons:"
-C_deviations.tex,,,,,C,44.0,4,"constante de conception, unité ou ordinal","5, 6, 4 bis & Forecast comparisons: S"
-C_deviations.tex,,,,,C,44.0,10,"constante de conception, unité ou ordinal",ons: Student interval and sign test over the 10 test years added to the boots
-C_deviations.tex,,,,,C,44.0,10,"constante de conception, unité ou ordinal","d to the bootstrap, which is too narrow with 10 years, and used for significa"
-C_deviations.tex,,,,,C,44.0,50,compte du plan (contrôlé en partie B),cance; double machine learning repeated over 50 splits of the years into fold
-C_deviations.tex,,,,,C,44.0,2,"constante de conception, unité ou ordinal","calibrated by the bootstrap by year (the $ ^2$ test rejects in  \,\"
-C_deviations.tex,,,,,C,45.0,123,compte du plan (contrôlé en partie B),"ll & Every random seed of the project set to 123, after the results were known"
-C_deviations.tex,,,,,C,45.0,15,contrôlé (partie B),"sitive to it (double machine learning within 15\,\"
-C_deviations.tex,,,,,C,46.0,4,"constante de conception, unité ou ordinal",4 bis & Value of 2003 given as
-C_deviations.tex,,,,,C,46.0,2003,année ou période,4 bis & Value of 2003 given as a range (observed ga
-C_deviations.tex,,,,,C,46.0,2002,année ou période,"the linear formula, pairs carried over from 2002, Eurostat price of 2003); chec"
-C_deviations.tex,,,,,C,46.0,2003,année ou période,"rs carried over from 2002, Eurostat price of 2003); check of the linear formula"
-C_deviations.tex,,,,,C,47.0,4,"constante de conception, unité ou ordinal",4 bis & Rainfed yields computed
-C_deviations.tex,,,,,C,48.0,4,"constante de conception, unité ou ordinal","4, 4 bis, 6 & Size of clustering"
-C_deviations.tex,,,,,C,48.0,4,"constante de conception, unité ou ordinal","4, 4 bis, 6 & Size of clustering b"
-C_deviations.tex,,,,,C,48.0,6,"constante de conception, unité ou ordinal","4, 4 bis, 6 & Size of clustering by year,"
-C_deviations.tex,,,,,C,48.0,2010,année ou période,"draws), and their $p$-values for wheat over 2010--2025 and for H1 & Added late"
-C_deviations.tex,,,,,C,48.0,2025,année ou période,"), and their $p$-values for wheat over 2010--2025 and for H1 & Added later \\"
-C_deviations.tex,,,,,C,49.0,4,"constante de conception, unité ou ordinal","4 bis, 5 & The wheat forecast f"
-C_deviations.tex,,,,,C,49.0,5,"constante de conception, unité ou ordinal","4 bis, 5 & The wheat forecast for 2026"
-C_deviations.tex,,,,,C,49.0,2026,année ou période,"4 bis, 5 & The wheat forecast for 2026 was computed in the same run"
-C_deviations.tex,,,,,C,49.0,2026,année ou période,"ame run that read the early estimates of the 2026 harvest, which contain provis"
-C_deviations.tex,,,,,C,49.0,2027,année ou période,"enter the forecast, but it is not blind, and 2027 will be the first prospective"
-C_deviations.tex,,,,,C,49.0,4,"constante de conception, unité ou ordinal",r future harvests uses the Student interval (4 degrees of freedom) instead o
-C_deviations.tex,,,,,C,49.0,5,"constante de conception, unité ou ordinal","d of the bootstrap, which is too narrow with 5 years & Written into the spec"
-C_deviations.tex,,,,,C,50.0,4,"constante de conception, unité ou ordinal","4, 4 bis & The projections of he"
-C_deviations.tex,,,,,C,50.0,4,"constante de conception, unité ou ordinal","4, 4 bis & The projections of heat"
-C_deviations.tex,,,,,C,50.0,4,"constante de conception, unité ou ordinal","under warming go beyond the plans of phases 4 and 4 bis, which excluded any"
-C_deviations.tex,,,,,C,50.0,4,"constante de conception, unité ou ordinal","warming go beyond the plans of phases 4 and 4 bis, which excluded any extra"
-C_deviations.tex,,,,,C,55.0,2026,année ou période,re harvests and the first wheat forecast for 2026 are protected by the tests of
-C_deviations.tex,,,,,C,55.0,256,"identifiant, version, licence ou code","sts of the repository, which check their SHA-256 hashes and fail if either fil"
-C_deviations.tex,,,,,C,55.0,10.17605,"identifiant, version, licence ou code","gistered on OSF, with the same hashes ( {doi:10.17605/OSF.IO/QKNAV})."
+C_deviations.tex,,,,,C,41.0,4,"constante de conception, unité ou ordinal","4 bis & Seven variants of A1, l"
+C_deviations.tex,,,,,C,41.0,"9,999",compte du plan (contrôlé en partie B),"of A1, listed before their computation with 9,999 draws but after a review had"
+C_deviations.tex,,,,,C,41.0,999,à examiner,ter a review had estimated most of them with 999: growing degree-days and prec
+C_deviations.tex,,,,,C,41.0,2003,année ou période,"ys and precipitation added, the same without 2003, linear trends per department,"
+C_deviations.tex,,,,,C,42.0,4,"constante de conception, unité ou ordinal",4 bis & H1 under CR2 with Bell-
+C_deviations.tex,,,,,C,42.0,5,"constante de conception, unité ou ordinal","main test & Added later; neither rejects at 5\,\"
+C_deviations.tex,,,,,C,43.0,4,"constante de conception, unité ou ordinal",4 bis & Exploratory estimates b
+C_deviations.tex,,,,,C,43.0,2003,année ou période,titude comparison; residual autocorrelation; 2003 linearity check & Added later
+C_deviations.tex,,,,,C,44.0,4,"constante de conception, unité ou ordinal","4, 4 bis, 6 & Bootstrap module m"
+C_deviations.tex,,,,,C,44.0,4,"constante de conception, unité ou ordinal","4, 4 bis, 6 & Bootstrap module mad"
+C_deviations.tex,,,,,C,44.0,6,"constante de conception, unité ou ordinal","4, 4 bis, 6 & Bootstrap module made to dr"
+C_deviations.tex,,,,,C,44.0,10,"constante de conception, unité ou ordinal",e is restored) and to demean with tolerance $10^{-12}$; placebo sizes and pow
+C_deviations.tex,,,,,C,44.0,12,"constante de conception, unité ou ordinal",restored) and to demean with tolerance $10^{-12}$; placebo sizes and powers r
+C_deviations.tex,,,,,C,45.0,5,"constante de conception, unité ou ordinal","5, 6, 4 bis & Forecast compariso"
+C_deviations.tex,,,,,C,45.0,6,"constante de conception, unité ou ordinal","5, 6, 4 bis & Forecast comparisons:"
+C_deviations.tex,,,,,C,45.0,4,"constante de conception, unité ou ordinal","5, 6, 4 bis & Forecast comparisons: S"
+C_deviations.tex,,,,,C,45.0,10,"constante de conception, unité ou ordinal",ons: Student interval and sign test over the 10 test years added to the boots
+C_deviations.tex,,,,,C,45.0,10,"constante de conception, unité ou ordinal","d to the bootstrap, which is too narrow with 10 years, and used for significa"
+C_deviations.tex,,,,,C,45.0,50,compte du plan (contrôlé en partie B),cance; double machine learning repeated over 50 splits of the years into fold
+C_deviations.tex,,,,,C,45.0,2,"constante de conception, unité ou ordinal","calibrated by the bootstrap by year (the $ ^2$ test rejects in  \,\"
+C_deviations.tex,,,,,C,46.0,123,compte du plan (contrôlé en partie B),"ll & Every random seed of the project set to 123, after the results were known"
+C_deviations.tex,,,,,C,46.0,15,contrôlé (partie B),"sitive to it (double machine learning within 15\,\"
+C_deviations.tex,,,,,C,47.0,4,"constante de conception, unité ou ordinal",4 bis & Value of 2003 given as
+C_deviations.tex,,,,,C,47.0,2003,année ou période,4 bis & Value of 2003 given as a range (observed ga
+C_deviations.tex,,,,,C,47.0,2002,année ou période,"the linear formula, pairs carried over from 2002, Eurostat price of 2003); chec"
+C_deviations.tex,,,,,C,47.0,2003,année ou période,"rs carried over from 2002, Eurostat price of 2003); check of the linear formula"
+C_deviations.tex,,,,,C,48.0,4,"constante de conception, unité ou ordinal",4 bis & Rainfed yields computed
+C_deviations.tex,,,,,C,49.0,4,"constante de conception, unité ou ordinal","4, 4 bis, 6 & Size of clustering"
+C_deviations.tex,,,,,C,49.0,4,"constante de conception, unité ou ordinal","4, 4 bis, 6 & Size of clustering b"
+C_deviations.tex,,,,,C,49.0,6,"constante de conception, unité ou ordinal","4, 4 bis, 6 & Size of clustering by year,"
+C_deviations.tex,,,,,C,49.0,2010,année ou période,"draws), and their $p$-values for wheat over 2010--2025 and for H1 & Added late"
+C_deviations.tex,,,,,C,49.0,2025,année ou période,"), and their $p$-values for wheat over 2010--2025 and for H1 & Added later \\"
+C_deviations.tex,,,,,C,50.0,4,"constante de conception, unité ou ordinal","4 bis, 5 & The wheat forecast f"
+C_deviations.tex,,,,,C,50.0,5,"constante de conception, unité ou ordinal","4 bis, 5 & The wheat forecast for 2026"
+C_deviations.tex,,,,,C,50.0,2026,année ou période,"4 bis, 5 & The wheat forecast for 2026 was computed in the same run"
+C_deviations.tex,,,,,C,50.0,2026,année ou période,"ame run that read the early estimates of the 2026 harvest, which contain provis"
+C_deviations.tex,,,,,C,50.0,2027,année ou période,"enter the forecast, but it is not blind, and 2027 will be the first prospective"
+C_deviations.tex,,,,,C,50.0,4,"constante de conception, unité ou ordinal",r future harvests uses the Student interval (4 degrees of freedom) instead o
+C_deviations.tex,,,,,C,50.0,5,"constante de conception, unité ou ordinal","d of the bootstrap, which is too narrow with 5 years & Written into the spec"
+C_deviations.tex,,,,,C,51.0,4,"constante de conception, unité ou ordinal","4, 4 bis & The projections of he"
+C_deviations.tex,,,,,C,51.0,4,"constante de conception, unité ou ordinal","4, 4 bis & The projections of heat"
+C_deviations.tex,,,,,C,51.0,4,"constante de conception, unité ou ordinal","under warming go beyond the plans of phases 4 and 4 bis, which excluded any"
+C_deviations.tex,,,,,C,51.0,4,"constante de conception, unité ou ordinal","warming go beyond the plans of phases 4 and 4 bis, which excluded any extra"
+C_deviations.tex,,,,,C,56.0,2026,année ou période,re harvests and the first wheat forecast for 2026 are protected by the tests of
+C_deviations.tex,,,,,C,56.0,256,"identifiant, version, licence ou code","sts of the repository, which check their SHA-256 hashes and fail if either fil"
+C_deviations.tex,,,,,C,56.0,10.17605,"identifiant, version, licence ou code","gistered on OSF, with the same hashes ( {doi:10.17605/OSF.IO/QKNAV})."
 D_robustness.tex,,,,,C,9.0,2010,année ou période,{Wheat 2010--2025 (phase 4): heat coeffic
 D_robustness.tex,,,,,C,9.0,2025,année ou période,{Wheat 2010--2025 (phase 4): heat coefficient i
 D_robustness.tex,,,,,C,9.0,4,"constante de conception, unité ou ordinal",{Wheat 2010--2025 (phase 4): heat coefficient in every s

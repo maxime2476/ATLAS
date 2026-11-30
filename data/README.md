@@ -90,6 +90,8 @@ Rscript R/32_q1_partage.R                                         # A1 selon le 
 Rscript R/33_tailles_temporelles.R                                # taille du cluster par année, à deux dimensions et de Driscoll-Kraay (~1 min)
 Rscript R/34_q1_cr2_wcu.R                                         # H1 sous CR2 (ddl de Bell-McCaffrey) et bootstrap non restreint, avec leur taille (~20 s)
 Rscript R/35_test_recoltes_futures.R                              # test figé du maïs sur 2026-2030 (en attente des récoltes définitives)
+uv run python scripts/50_q1_variantes.py                         # masques irrigué / non irrigué approchés (BNPE), DML à nuisances linéaires (~10 s)
+Rscript R/36_q1_variantes.R                                       # variantes de H1 ajoutées après la revue, liste fixée en annexe C (~40 s)
 # projections DRIAS (compte personnel ; DRIAS_LOGIN et DRIAS_PASSWORD dans .env ; Chromium : playwright install chromium)
 uv run --with playwright==1.63.0 python scripts/37_drias_telechargement.py commander     # 34 commandes (~1 h 15)
 uv run --with playwright==1.63.0 python scripts/37_drias_telechargement.py fenetres      # fenêtres TRACC par modèle

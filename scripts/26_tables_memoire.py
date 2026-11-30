@@ -694,6 +694,39 @@ def main() -> None:
     wcu = cw[cw.inference.str.startswith("WCU")].iloc[0]
     n["CrTwoP"], n["CrTwoDf"], n["CrTwoSize"] = pv(cr2.p_unilateral_droite), f"{cr2.ddl:.1f}", pct(100 * cr2.taille_5pct)
     n["WcuP"], n["WcuSize"] = pv(wcu.p_unilateral_droite), pct(100 * wcu.taille_5pct)
+    # Variantes ajoutées après la revue (R/36, liste fixée en annexe C) et diagnostics de la DML (scripts/50).
+    va = pd.read_csv(TAB / "phase7_q1_variantes.csv").set_index("code")
+    lab = {"A1": "Main specification", "V1": "+ growing degree-days and precipitation",
+           "V1b": "+ growing degree-days and precipitation, without 2003", "V2": "+ linear trend per department",
+           "V3": "Region $\\times$ year instead of year effects", "V4": "Heat on the approximate irrigated mask",
+           "V5": "Heat on the approximate rainfed mask", "V6": "Double machine learning, linear nuisances"}
+    vrows = [f"{lab[k]} & ${r.estimation:+.4f}$ & ${r.effet_pct_par_dd:+.2f}$ & ${r.ecart_a_A1_pct:+.0f}$ & "
+             f"{pv(r.p_wcr_unilateral_droite)} & {int(r.n)} \\\\" for k, r in va.iterrows()]
+    (OUT / "maize_variants.tex").write_text(
+        "% GÉNÉRÉ par scripts/26_tables_memoire.py (phase7_q1_variantes.csv)\n"
+        "\\begin{tabular}{>{\\raggedright}p{6.8cm}rrrrr}\n\\toprule\n"
+        "Variant & $\\hat\\beta$ & \\% per DD & \\shortstack{Change\\\\vs A1 (\\%)} & "
+        "\\shortstack{$p$ boot.\\\\one-sided} & $n$ \\\\\n\\midrule\n" + "\n".join(vrows)
+        + "\n\\bottomrule\n\\end{tabular}\n")
+    for k, m in [("V1", "VarGdd"), ("V1b", "VarGddNoThree"), ("V2", "VarTrend"), ("V3", "VarReg"),
+                 ("V4", "VarIrr"), ("V5", "VarPluv"), ("V6", "VarDmlLin")]:
+        n[f"{m}P"] = pv(va.loc[k, "p_wcr_unilateral_droite"])
+        if k != "V6":
+            n[f"{m}Pct"] = pct(va.loc[k, "effet_pct_par_dd"], 2)
+        if k in ("V1", "V3", "V6"):
+            n[f"{m}Gap"] = pct(abs(va.loc[k, "ecart_a_A1_pct"]), 0)
+    n["VarGddCoefP"], n["VarGddCorr"] = pv(va.loc["V1", "p_bilat_gdd_V1"]), f"{va.loc['V1', 'corr_intra_dd32_gdd']:.2f}"
+    n["VarN"] = str(len(va) - 1)
+    v = va.drop(index="A1")
+    n["VarSig"] = str(int((v.p_wcr_unilateral_droite < 0.05).sum()))
+    if not (v.estimation > 0).all():
+        raise SystemExit("le texte dit que toutes les variantes sont positives")
+    r2 = pd.read_csv(TAB / "phase7_dml_r2_hors_pli.csv").groupby("nuisances").median()
+    n["DmlRtwoY"], n["DmlRtwoD"] = f"{r2.loc['forêts', 'r2_hors_pli_ecart']:.2f}", f"{r2.loc['forêts', 'r2_hors_pli_chaleur']:.2f}"
+    n["DmlLinRtwoY"], n["DmlLinRtwoD"] = f"{r2.loc['linéaires', 'r2_hors_pli_ecart']:.2f}", f"{r2.loc['linéaires', 'r2_hors_pli_chaleur']:.2f}"
+    mk = pd.read_parquet(ROOT / "data" / "processed" / "meteo_masques_bnpe.parquet")
+    hot = mk.assign(e=mk.dd32_irr - mk.dd32_pluv).groupby("dep_code").e.mean()
+    n["BnpeHotter"], n["BnpeDeps"] = str(int((hot > 0).sum())), str(len(hot))
     # Signatures d'imputation de la ventilation irrigué / pluvial (échantillon principal).
     v2 = pd.read_csv(TAB / "phase7_signatures_saa.csv").iloc[0]
     if not (bool(v2.signature_retenue)):

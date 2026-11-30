@@ -46,6 +46,22 @@ L'écart d'altitude et l'indicatrice de relief dépassent le seuil retenu de 0,7
 | DML (forêts aléatoires sur SWI, P, ETP, GDD ; 5 plis formés d'années entières) + WCR | 0,016 (β = 0,0155) ; 0,022 (β = 0,0139, de 0,0092 à 0,0170 ; p < 0,05 dans 92 % des découpages) ; **p = 0,056 en combinant les découpages par deux fois la médiane** (médiane 0,028), β = 0,0134 (de 0,0107 à 0,0172 ; p < 0,05 dans 90 % des découpages) | Contrôles météo non linéaires : β 15,0 % plus bas que A1, **au-delà de la règle des 15 %** (12 % avec la graine d'origine) ; le DML ne confirme pas H1 seul ; lecture sensible à la graine |
 | DML, variante Mundlak (moyennes annuelles retirées dans les plis, moyennes départementales des contrôles et de la chaleur en variables ; 50 découpages) | 0,070 (deux fois la médiane ; médiane 0,035) | β = 0,0123 (de 0,0096 à 0,0170), 22 % plus bas que A1 ; p < 0,05 dans 82 % des découpages : la transformation préalable des effets fixes pèse sur le résultat |
 
+## Variantes ajoutées après la revue critique (`scripts/50_q1_variantes.py`, `R/36_q1_variantes.R`)
+
+Liste fixée (annexe C du mémoire) avant le calcul à 9 999 tirages, mais après une estimation à 999 tirages par la revue : exploratoire, tout est rapporté. WCR par année unilatéral à droite ; taille non mesurée.
+
+| Variante | % par DD | Écart à A1 | p unilatérale |
+|---|---|---|---|
+| A1 + degrés-jours de croissance 0-32 °C + précipitations de juillet-août | 1,18 | −26 % | 0,025 |
+| La même sans 2003 | 2,02 | +27 % | 0,079 |
+| Tendances linéaires par département | 1,99 | +25 % | 0,007 |
+| Effets fixes région × année | 3,02 | +88 % | 0,002 |
+| Chaleur et SWI du masque irrigué approché (BNPE) | 1,57 | −1 % | 0,011 |
+| Chaleur et SWI du masque non irrigué approché (BNPE) | 1,46 | −8 % | 0,004 |
+| DML à nuisances linéaires (médiane de 50 découpages, deux fois la médiane des p) | 1,11 | −30 % | 0,077 |
+
+**Lecture :** le coefficient des degrés-jours de croissance n'est pas détectable (p bilatérale 0,54) ; la baisse de β vient de leur corrélation intra avec la chaleur extrême (0,45) : les données ne séparent pas chaleur extrême et chaleur moyenne. Les forêts de la DML prédisent mal les nuisances (R² hors pli médian 0,06 pour la chaleur, −0,09 pour l'écart, contre 0,17 et 0,03 en linéaire) : la baisse plus faible du DML par forêts vient de contrôles qui ajustent moins, pas de contrôles flexibles « peu coûteux ». Les contrôles de changements locaux (tendances, région × année) font monter β ; les masques BNPE (masque irrigué plus chaud dans 16 départements sur 17) le laissent presque inchangé.
+
 **Lecture :** le statut de H1 reste fixé par le WCR (règle de la phase 4 bis). Mais la significativité au seuil de 5 % **dépend de la méthode d'inférence** : le jackknife par grappes donne p = 0,074 (taille 5,7 %), le CR2 avec ddl de Bell-McCaffrey p = 0,071 (taille 4,3 %) et le bootstrap non restreint p = 0,087 (taille 6,7 %) ; ces procédures, aussi bien calibrées que le WCR, ne sont pas des preuves indépendantes (toutes traitent la même année dominante, 2003). Le DML, plus petit d'un huitième à un cinquième, ne passe pas le seuil une fois ses découpages combinés correctement. C'est une réserve à citer.
 
 ## Taille et levier

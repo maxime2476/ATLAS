@@ -150,6 +150,7 @@ Ajoutées après les estimations principales, exploratoires ; elles ne changent 
 |---|---|---|
 | Inférence de H1 : jackknife par année (CV3), randomisation, DML (forêts aléatoires) | p = 0,074 ; 0,002 ; DML : β médian = 0,0134 sur 50 découpages en plis (p = 0,056) | La significativité dépend de la méthode ; le DML baisse β de 15 à 22 % et dépend du découpage et de la graine |
 | Bootstrap de la statistique du CV3 | p = 0,019, taille 3,7 % | Le désaccord WCR / CV3 tient à la loi de référence, pas aux données |
+| Variantes ajoutées après la revue : degrés-jours de croissance et précipitations ; tendances par département ; région × année ; masques BNPE ; DML linéaire | 1,18 % (p = 0,025) ; 1,99 % ; 3,02 % ; 1,57 et 1,46 % ; 1,11 % (p = 0,077) | La chaleur moyenne abaisse β d'un quart (données incapables de la séparer de la chaleur extrême) ; les contrôles locaux le relèvent |
 | CR2 avec ddl de Bell-McCaffrey ; bootstrap non restreint (WCU) | p = 0,071 (4,1 ddl effectifs), taille 4,3 % ; p = 0,087, taille 6,7 % | Aussi bien calibrés que le WCR, ils ne rejettent pas : les données ne tranchent pas la significativité à 5 % |
 | Levier de 2003 | 41 % (2000-2025), 80 % (2000-2009) | La réplication repose sur un été |
 | Retrait de chaque année ; corrélation sérielle simulée | Significatif 26 fois sur 26 ; taille 5,0 à 8,0 % | La règle de décision tient |
