@@ -988,27 +988,23 @@ def main() -> None:
 
     # Résumé court pour les métadonnées arXiv (limite de 1 920 caractères), généré à partir des mêmes chiffres.
     abstract = (
-        "Does the yield advantage of irrigated maize grow in hot summers? Using French department yields "
-        "reported separately for irrigated and rainfed grain maize (2000-2025) and heat "
-        "on an 8 km grid weighted by maize parcels, I compare the two modes within department-years. The hypothesis came "
-        "from an exploratory analysis of 2010-2025; 2000-2009, unused by it, serves as a replication. In 17 departments outside the South-West, each degree-day above 32 C in July-August is associated with a "
-        f"{n['QonePct']}% higher irrigated-to-rainfed yield ratio (one-sided wild cluster bootstrap by year, "
-        f"p = {n['QoneP']}). This meets the study's decision rule; the sign is robust, its significance fragile: "
-        f"{n['ExploSharePct']}% of the sample comes from the "
-        "exploratory years. The only new evidence, 2000-2009, keeps the sign at about half its 2010-2025 size, a "
-        f"difference driven by 2003 (p = {n['QoneReplP']}, power about {n['ReplPower']}%), and fails with department-wide "
-        f"heat. Without the six departments with uplands it is not significant (p = {n['NoReliefP']}), "
-        f"nor with a cluster jackknife against a Student distribution (p = {n['CvThreeP']}; bootstrapped, "
-        f"p = {n['CvBootP']}). "
-        "It holds with E-OBS temperatures, agrees with satellite surface temperature (which also "
-        "reflects crop water stress), and replicates on silage maize, whose statistics partly copy grain's. "
-        "With the vapour pressure deficit in the model, the association moves to the drying power "
-        "of the air: it concerns hot, dry summers, not extreme heat as such. Repeated irrigated-rainfed ratios in the older statistics suggest "
-        "imputation, a live threat; computed rainfed yields could bias it upwards. A planned interaction with water restrictions has the wrong sign. "
-        "The result is an association, not the causal effect of irrigation. Here, "
-        "department-clustered or Conley (200 km) standard errors reject a true null in "
-        f"{n['UsualSizeMin']}% to {n['UsualSizeMax']}% of placebo simulations. Wheat over 1959-2025 and "
-        "out-of-sample forecasts give null results.")
+        "Does the yield advantage of irrigated maize grow in hot summers? French agricultural statistics report grain "
+        "maize yields separately for irrigated and rainfed land in each department. I relate the log ratio of the two, "
+        "over 2000-2025, to degree-days above 32 C in July-August, computed on an 8 km grid and weighted by the area of "
+        f"maize parcels. In 17 departments, each degree-day is associated with a {n['QonePct']}% higher ratio of irrigated "
+        f"to rainfed yield (one-sided wild cluster bootstrap by year, p = {n['QoneP']}; 90% interval {n['CiNinetyLow']} to "
+        f"{n['CiNinetyHigh']}%). This meets the study's decision rule, but while the sign is robust, the significance is "
+        "fragile. Part of the irrigated-rainfed split of the older statistics seems carried over from year to year. The "
+        "summer of 2003 carries most of the information: without the six departments with uplands, with department-wide "
+        "weather, or under three other inferences with an acceptable size (cluster jackknife, CR2, unrestricted "
+        "bootstrap), the association is not significant at 5%. The hypothesis came from an exploratory analysis of "
+        f"2010-2025, which supplies {n['ExploSharePct']}% of the sample, and the unused decade 2000-2009 keeps the sign "
+        "at about half the size. With mean warmth and rainfall controlled for, the estimate is a quarter smaller, and "
+        "the vapour pressure deficit absorbs it: the result concerns hot, dry summers rather than extreme heat alone. "
+        "It is an association, not the causal effect of irrigation; a test on the 2026-2030 harvests is registered. "
+        "Methodologically, in placebo simulations that keep the real geography of each summer, standard errors "
+        f"clustered by department, or Conley, reject a true null in {n['UsualSizeMin']}% to {n['UsualSizeMax']}% of "
+        "cases. Wheat yields over 1959-2025 and out-of-sample forecasts give null results.")
     if len(abstract) > 1920:
         raise RuntimeError(f"résumé trop long : {len(abstract)} caractères")
     (ROOT / "memoire" / "arxiv_abstract.txt").write_text(abstract + "\n")

@@ -61,15 +61,11 @@ C_deviations.tex,"double machine learning within 15\,\%",règle de lecture du DM
 07_maize.tex,taken around 10:30,source citée,SOURCE EXTERNE,"à vérifier dans la référence, pas dans le code",B,,,,
 09_forecasting.tex,until 18:00 UTC,source citée,SOURCE EXTERNE,"à vérifier dans la référence, pas dans le code",B,,,,
 01_introduction.tex,about a quarter of the heat sensitivity,source citée,SOURCE EXTERNE,"à vérifier dans la référence, pas dans le code",B,,,,
-00_abstract.tex,,,,,C,2.0,2000,année ou période,"epartment. I relate the gap between the two, 2000--2025, to degree-days above 3"
-00_abstract.tex,,,,,C,2.0,2025,année ou période,"ent. I relate the gap between the two, 2000--2025, to degree-days above 32\,$^{"
-00_abstract.tex,,,,,C,2.0,32,"constante de conception, unité ou ordinal","en the two, 2000--2025, to degree-days above 32\,$^{ }$C in July--August, com"
-00_abstract.tex,,,,,C,2.0,8,"constante de conception, unité ou ordinal","32\,$^{ }$C in July--August, computed on an 8~km grid and averaged with wei"
-00_abstract.tex,,,,,C,2.0,2010,année ou période,"was suggested by an exploratory analysis of 2010--2025; the decade 2000--2009,"
-00_abstract.tex,,,,,C,2.0,2025,année ou période,"uggested by an exploratory analysis of 2010--2025; the decade 2000--2009, which"
-00_abstract.tex,,,,,C,2.0,2000,année ou période,"ploratory analysis of 2010--2025; the decade 2000--2009, which that analysis di"
-00_abstract.tex,,,,,C,2.0,2009,année ou période,"ory analysis of 2010--2025; the decade 2000--2009, which that analysis did not u"
-00_abstract.tex,,,,,C,2.0,17,compte du plan (contrôlé en partie B),"sis did not use, serves as a replication. In 17 departments outside the South"
+00_abstract.tex,,,,,C,2.0,2000,année ou période,"ent. I relate the log ratio of the two, over 2000--2025, to degree-days above 3"
+00_abstract.tex,,,,,C,2.0,2025,année ou période,"relate the log ratio of the two, over 2000--2025, to degree-days above 32\,$^{"
+00_abstract.tex,,,,,C,2.0,32,"constante de conception, unité ou ordinal","e two, over 2000--2025, to degree-days above 32\,$^{ }$C in July--August, com"
+00_abstract.tex,,,,,C,2.0,8,"constante de conception, unité ou ordinal","32\,$^{ }$C in July--August, computed on an 8~km grid and weighted by the a"
+00_abstract.tex,,,,,C,2.0,17,compte du plan (contrôlé en partie B),"nd weighted by the area of maize parcels. In 17 departments, each degree-day"
 01_introduction.tex,,,,,C,4.0,2003,année ou période,"ze departments studied here, July and August 2003 brought  {} degree-days above"
 01_introduction.tex,,,,,C,4.0,32,"constante de conception, unité ou ordinal","nd August 2003 brought  {} degree-days above 32\,$^{ }$C on average,  {} time"
 01_introduction.tex,,,,,C,4.0,2000,année ou période,"age,  {} times more than any other summer of 2000--2025 ( ). Maize suffered, bu"
@@ -87,27 +83,15 @@ C_deviations.tex,"double machine learning within 15\,\%",règle de lecture du DM
 01_introduction.tex,,,,,C,28.0,17,compte du plan (contrôlé en partie B),In the 17 departments with the best qua
 01_introduction.tex,,,,,C,28.0,2025,année ou période,"epartments with the best quality status (the 2025 status, applied to the whole"
 01_introduction.tex,,,,,C,28.0,32,"constante de conception, unité ou ordinal","to the whole period), each degree-day above 32\,$^{ }$C in July--August is a"
-01_introduction.tex,,,,,C,30.0,2026,année ou période,evidence will come from a test fixed for the 2026--2030 harvests ( ). Of the de
-01_introduction.tex,,,,,C,30.0,2030,année ou période,ce will come from a test fixed for the 2026--2030 harvests ( ). Of the departme
-01_introduction.tex,,,,,C,34.0,2000,année ou période,"{New years.} On 2000--2009 alone, a decade no earl"
-01_introduction.tex,,,,,C,34.0,2009,année ou période,"{New years.} On 2000--2009 alone, a decade no earlier an"
-01_introduction.tex,,,,,C,34.0,2010,année ou période,"sign with the maize mask, at about half the 2010--2025 estimate ( \,\"
-01_introduction.tex,,,,,C,34.0,2025,année ou période,"with the maize mask, at about half the 2010--2025 estimate ( \,\"
-01_introduction.tex,,,,,C,35.0,2008,année ou période,{An older map of maize.} With a 2008 map of parcel blocks (grain a
-01_introduction.tex,,,,,C,35.0,2015,année ou période,"l blocks (grain and silage maize) instead of 2015--2017 parcels, almost nothing"
-01_introduction.tex,,,,,C,35.0,2017,année ou période,"ks (grain and silage maize) instead of 2015--2017 parcels, almost nothing chang"
-01_introduction.tex,,,,,C,36.0,2003,année ou période,).   shows that this measure understates the 2003 heat where maize grows in dep
-01_introduction.tex,,,,,C,36.0,2010,année ou période,is measure gives a stronger association over 2010--2025 is unexplained.
-01_introduction.tex,,,,,C,36.0,2025,année ou période,sure gives a stronger association over 2010--2025 is unexplained.
-01_introduction.tex,,,,,C,38.0,2003,année ou période,"{Another inference.} The summer of 2003 carries  \,\"
-01_introduction.tex,,,,,C,39.0,2010,année ou période,"ainfed yields the statistics also report for 2010--2025, shows the same associa"
-01_introduction.tex,,,,,C,39.0,2025,année ou période,"yields the statistics also report for 2010--2025, shows the same association ("
-01_introduction.tex,,,,,C,44.0,2016,année ou période,action with crisis-level water restrictions (2016--2025) has the opposite sign
-01_introduction.tex,,,,,C,44.0,2025,année ou période,with crisis-level water restrictions (2016--2025) has the opposite sign to the
-01_introduction.tex,,,,,C,44.0,1959,année ou période,"lly as the positive one. For soft wheat over 1959--2025, heat at the end of the"
-01_introduction.tex,,,,,C,44.0,2025,année ou période,"the positive one. For soft wheat over 1959--2025, heat at the end of the cycle"
-01_introduction.tex,,,,,C,48.0,2000,année ou période,"ully measured: in the older release used for 2000--2009, the irrigated-to-rainf"
-01_introduction.tex,,,,,C,48.0,2009,année ou période,"easured: in the older release used for 2000--2009, the irrigated-to-rainfed rati"
+01_introduction.tex,,,,,C,30.0,90,"constante de conception, unité ou ordinal","fragile, and its magnitude uncertain, with a 90\,\"
+01_introduction.tex,,,,,C,32.0,2000,année ou période,"ure of yield.} In the older release used for 2000--2009, the ratio of irrigated"
+01_introduction.tex,,,,,C,32.0,2009,année ou période,"yield.} In the older release used for 2000--2009, the ratio of irrigated to rai"
+01_introduction.tex,,,,,C,33.0,2003,année ou période,"departments carry the result.} The summer of 2003 carries  \,\"
+01_introduction.tex,,,,,C,39.0,2016,année ou période,action with crisis-level water restrictions (2016--2025) has the opposite sign
+01_introduction.tex,,,,,C,39.0,2025,année ou période,with crisis-level water restrictions (2016--2025) has the opposite sign to the
+01_introduction.tex,,,,,C,39.0,1959,année ou période,"lly as the positive one. For soft wheat over 1959--2025, heat at the end of the"
+01_introduction.tex,,,,,C,39.0,2025,année ou période,"the positive one. For soft wheat over 1959--2025, heat at the end of the cycle"
+01_introduction.tex,,,,,C,43.0,1,"constante de conception, unité ou ordinal",me itself is not fully measured (reservation~1 above). The estimates also co
 02_literature.tex,,,,,C,8.0,29,source externe (littérature),"with temperature up to a threshold of about 29 to 32\,$^{ }$C, depending on"
 02_literature.tex,,,,,C,8.0,32,source externe (littérature),"temperature up to a threshold of about 29 to 32\,$^{ }$C, depending on the cr"
 02_literature.tex,,,,,C,10.0,1950,année ou période,"o the full distribution of temperatures over 1950--2015, with department fixed"
