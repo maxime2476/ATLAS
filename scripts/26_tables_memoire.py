@@ -688,6 +688,12 @@ def main() -> None:
     n["CvThreePowFull"] = f"{100 * pw.loc[0.016, 'cv3']:.0f}"
     if not (sz.lecture == "calibré"):
         raise SystemExit("le texte suit la lecture « à peu près calibré » de la taille du CV3")
+    # CR2 avec ddl de Bell-McCaffrey et bootstrap non restreint (R/34), avec leur taille sur les permutations de R/14.
+    cw = pd.read_csv(TAB / "phase7_cr2_wcu.csv")
+    cr2 = cw[cw.inference.str.startswith("CR2")].iloc[0]
+    wcu = cw[cw.inference.str.startswith("WCU")].iloc[0]
+    n["CrTwoP"], n["CrTwoDf"], n["CrTwoSize"] = pv(cr2.p_unilateral_droite), f"{cr2.ddl:.1f}", pct(100 * cr2.taille_5pct)
+    n["WcuP"], n["WcuSize"] = pv(wcu.p_unilateral_droite), pct(100 * wcu.taille_5pct)
     # Signatures d'imputation de la ventilation irrigué / pluvial (échantillon principal).
     v2 = pd.read_csv(TAB / "phase7_signatures_saa.csv").iloc[0]
     if not (bool(v2.signature_retenue)):

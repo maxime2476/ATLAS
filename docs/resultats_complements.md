@@ -40,11 +40,13 @@ L'écart d'altitude et l'indicatrice de relief dépassent le seuil retenu de 0,7
 |---|---|---|
 | WCR par année (référence, règle de décision) | 0,007 | — |
 | Jackknife par année (CV3), t à 25 ddl | **0,074** | Recommandé par MacKinnon, Nielsen et Webb (2023) avec peu de grappes ; taille mesurée ensuite : 5,7 %, contre 3,7 % pour le WCR |
+| CR2, ddl de Bell-McCaffrey (`R/34_q1_cr2_wcu.R`) | **0,071** | 4,1 ddl effectifs au lieu de 25 (2003 domine) ; taille sur les permutations de R/14 : 4,3 % |
+| Bootstrap sauvage non restreint (WCU), poids de Webb | **0,087** | Taille 6,7 % sur les mêmes permutations |
 | Randomisation (5 000 dérangements des années, statistique β̂) | 0,002 | L'effet réel éventuel reste dans l'erreur du placebo |
 | DML (forêts aléatoires sur SWI, P, ETP, GDD ; 5 plis formés d'années entières) + WCR | 0,016 (β = 0,0155) ; 0,022 (β = 0,0139, de 0,0092 à 0,0170 ; p < 0,05 dans 92 % des découpages) ; **p = 0,056 en combinant les découpages par deux fois la médiane** (médiane 0,028), β = 0,0134 (de 0,0107 à 0,0172 ; p < 0,05 dans 90 % des découpages) | Contrôles météo non linéaires : β 15,0 % plus bas que A1, **au-delà de la règle des 15 %** (12 % avec la graine d'origine) ; le DML ne confirme pas H1 seul ; lecture sensible à la graine |
 | DML, variante Mundlak (moyennes annuelles retirées dans les plis, moyennes départementales des contrôles et de la chaleur en variables ; 50 découpages) | 0,070 (deux fois la médiane ; médiane 0,035) | β = 0,0123 (de 0,0096 à 0,0170), 22 % plus bas que A1 ; p < 0,05 dans 82 % des découpages : la transformation préalable des effets fixes pèse sur le résultat |
 
-**Lecture :** le statut de H1 reste fixé par le WCR (règle de la phase 4 bis). Mais la significativité au seuil de 5 % **dépend de la méthode d'inférence** : le jackknife par grappes donne p = 0,074, avec une taille mesurée de 5,7 %, et le DML, plus petit d'un huitième à un cinquième, ne passe pas le seuil une fois ses découpages combinés correctement. C'est une réserve à citer.
+**Lecture :** le statut de H1 reste fixé par le WCR (règle de la phase 4 bis). Mais la significativité au seuil de 5 % **dépend de la méthode d'inférence** : le jackknife par grappes donne p = 0,074 (taille 5,7 %), le CR2 avec ddl de Bell-McCaffrey p = 0,071 (taille 4,3 %) et le bootstrap non restreint p = 0,087 (taille 6,7 %) ; ces procédures, aussi bien calibrées que le WCR, ne sont pas des preuves indépendantes (toutes traitent la même année dominante, 2003). Le DML, plus petit d'un huitième à un cinquième, ne passe pas le seuil une fois ses découpages combinés correctement. C'est une réserve à citer.
 
 ## Taille et levier
 
