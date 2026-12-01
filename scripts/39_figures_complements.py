@@ -1,4 +1,4 @@
-"""Étape 39 : quatre figures ajoutées ensuite au mémoire (descriptives, aucune nouvelle estimation).
+"""Étape 39 : cinq figures ajoutées ensuite au mémoire (descriptives, aucune nouvelle estimation).
 
 Usage : uv run python scripts/39_figures_complements.py
 Sorties (memoire/figures/, PDF, en anglais, sans titre : la légende LaTeX en tient lieu) :
@@ -6,6 +6,7 @@ Sorties (memoire/figures/, PDF, en anglais, sans titre : la légende LaTeX en ti
   fig8_chaleur_projections.pdf     chaleur de juillet-août observée 1976-2025 et projetée (DRIAS, niveaux TRACC)
   fig9_carte_echantillon.pdf       les 38 départements de la population, l'échantillon principal et les reliefs
   fig10_multivers_choix.pdf        courbe des spécifications avec le panneau des choix
+  fig11_levier_annees.pdf          levier partiel de chaque année et estimation sans cette année (lit R/30)
 Même palette que scripts/20_figures_rapport.py.
 """
 
@@ -204,8 +205,35 @@ def fig_multivers():
     print(f"fig10 : {len(m)} spécifications, {sig.sum()} significatives")
 
 
+def fig_levier():
+    """Pourquoi 2003 domine : part de la variation utile de la chaleur portée par chaque année (levier partiel,
+    MacKinnon, Nielsen et Webb 2023) et coefficient de A1 quand on retire cette année."""
+    lv = pd.read_csv(TAB / "phase7_levier_par_annee.csv").sort_values("annee")
+    if not (len(lv) == 26 and abs(lv.levier_partiel.sum() - 1) < 1e-8):
+        raise SystemExit("26 années et des leviers partiels de somme 1 attendus")
+    pct_all = 100 * (np.exp(lv.beta.iloc[0]) - 1)
+    fig, (top, bot) = plt.subplots(2, 1, figsize=(7.2, 5.2), sharex=True, gridspec_kw={"height_ratios": [1.2, 1]})
+    colors = [ORANGE if a == 2003 else BLUE for a in lv.annee]
+    top.bar(lv.annee, 100 * lv.levier_partiel, color=colors, width=0.7)
+    top.axhline(100 * lv.inverse_G.iloc[0], color=INK2, linewidth=0.9, linestyle="--")
+    top.text(2004.5, 100 * lv.inverse_G.iloc[0] + 1.5, "equal share (1/26)", fontsize=8, color=INK2, ha="left")
+    top.set_ylabel("Partial leverage (%)", fontsize=9, color=INK2)
+    style(top)
+    bot.scatter(lv.annee, 100 * (np.exp(lv.beta_sans_annee) - 1), color=colors, s=22, zorder=3)
+    bot.axhline(pct_all, color=INK2, linewidth=0.9, linestyle="--")
+    bot.text(2004.5, pct_all + 0.05, "all years", fontsize=8, color=INK2, ha="left")
+    bot.set_ylabel("% per DD without the year", fontsize=9, color=INK2)
+    bot.set_xticks(range(2000, 2026, 5))
+    style(bot)
+    fig.tight_layout()
+    fig.savefig(OUT / "fig11_levier_annees.pdf", metadata=PDF_META)
+    plt.close(fig)
+    print(f"fig11 : levier de 2003 = {100 * lv.set_index('annee').levier_partiel[2003]:.0f} %")
+
+
 if __name__ == "__main__":
     fig_residus()
     fig_projections()
     fig_carte()
     fig_multivers()
+    fig_levier()

@@ -98,7 +98,7 @@ uv run --with playwright==1.63.0 python scripts/37_drias_telechargement.py fenet
 uv run --with playwright==1.63.0 python scripts/37_drias_telechargement.py telecharger   # 34 archives, 21 Go (~1 h 15)
 uv run python scripts/38_drias_indicateurs.py                     # degrés-jours et VPD par horizon (~15 min)
 uv run python scripts/42_drias_eau_swi.py                         # SWI projeté et projection de l'écart avec le sol (lit phase7_drias_horizons.csv de l'étape 38)
-uv run python scripts/39_figures_complements.py                  # figures 1, 2, 4 et 7 du mémoire (carte, résidus, courbe de spécification, projections)
+uv run python scripts/39_figures_complements.py                  # figures du mémoire : carte, résidus, courbe de spécification, projections, levier par année
 uv run python scripts/32_diagrammes_readme.py                   # diagrammes du README (chaîne de données, règle de décision, frise ; SVG)
 uv run python scripts/26_tables_memoire.py                        # chiffres et tableaux du mémoire (memoire/tables/)
 uv run python scripts/46_verifier_chiffres_memoire.py              # contrôle des chiffres du mémoire (macros et chiffres en dur)
