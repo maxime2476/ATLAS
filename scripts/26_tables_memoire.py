@@ -754,6 +754,8 @@ def main() -> None:
     n["HtwobSize"] = pct(sz[sz.index.str.contains("H2b")].iloc[0])
     n["HtwocSize"] = pct(sz[sz.index.str.contains("H2c")].iloc[0])
     n["ConleyFixedPct"] = pct(sz[sz.index.str.startswith("matrices de Conley")].iloc[0], 0)
+    cf = pd.read_csv(TAB / "phase4bis_q1_taille_conley.csv").set_index("matrices")
+    n["ConleyFixedN"], n["ConleySizeDp"] = str(int(cf.loc["corrigées par fixest", "n"])), pct(100 * cf.loc["définies positives", "taille_5pct"])
     lv = pd.read_csv(TAB / "phase7_levier_annees.csv")
     l03 = lv[lv.annee == 2003].set_index("periode")
     n["LevThree"], n["LevThreeEarly"] = pct(100 * l03.loc["2000-2025", "part_sxx"], 0), pct(100 * l03.loc["2000-2009", "part_sxx"], 0)

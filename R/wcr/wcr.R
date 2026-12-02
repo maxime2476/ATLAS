@@ -52,6 +52,8 @@ webb_weights <- function(G) {
 #            sans la convention (1 + #)/(B + 1) : p = 0 signifie qu'aucun tirage ne l'atteint, à lire
 #            p < 1/B (ex. p < 1/9 999).
 wcr_pvalue <- function(data, y, x, z, fe, cluster, weights, B = 9999, seed = 123) {
+  # fixest::demean retirerait en silence les lignes incomplètes : on refuse les valeurs manquantes.
+  stopifnot(!anyNA(data[, c(y, x, z, fe, cluster, weights)]))
   w <- data[[weights]]
   X <- as.matrix(data[, c(y, x, z)])
   dm <- fixest::demean(X, data[, fe], weights = w, tol = DEMEAN_TOL)
@@ -94,6 +96,7 @@ wcr_pvalue <- function(data, y, x, z, fe, cluster, weights, B = 9999, seed = 123
 # (ex. une variable et son carré, ou des écarts de pente entre périodes). Statistique W = b' V^{-1} b,
 # V en grappes (CR0), même principe restreint.
 wcr_wald_pvalue <- function(data, y, xs, z, fe, cluster, weights, B = 9999, seed = 123) {
+  stopifnot(!anyNA(data[, c(y, xs, z, fe, cluster, weights)]))
   w <- data[[weights]]
   dm <- fixest::demean(as.matrix(data[, c(y, xs, z)]), data[, fe], weights = w, tol = DEMEAN_TOL)
   zt <- dm[, z, drop = FALSE]

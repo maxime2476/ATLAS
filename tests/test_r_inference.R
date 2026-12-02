@@ -298,5 +298,18 @@ if (!file.exists(mais_path)) {
                                  weights = ~surface_ref_ha))[["dd_32_ja"]]) < 1e-10)
 }
 
+# =====================================================================================================
+# 7. Garde contre les valeurs manquantes de wcr_pvalue (demean les retirerait en silence)
+# =====================================================================================================
+local({
+  set.seed(7)
+  s <- data.frame(t = rep(2001:2010, each = 4), u = rep(letters[1:4], 10))
+  s$x <- rnorm(40); s$z <- rnorm(40); s$y <- 0.1 * s$x + rnorm(40); s$w <- 1
+  ok <- !inherits(try(wcr_pvalue(s, "y", "x", "z", c("u", "t"), "t", "w", B = 19), silent = TRUE), "try-error")
+  s$y[3] <- NA
+  refuse <- inherits(try(wcr_pvalue(s, "y", "x", "z", c("u", "t"), "t", "w", B = 19), silent = TRUE), "try-error")
+  check("7 wcr_pvalue refuse une valeur manquante (et accepte des données complètes)", ok && refuse)
+})
+
 cat(sprintf("\n%s : %d échec(s)\n", if (n_fail == 0) "SUCCÈS" else "ÉCHEC", n_fail))
 quit(status = if (n_fail == 0) 0 else 1)

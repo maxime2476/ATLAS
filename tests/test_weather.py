@@ -87,3 +87,18 @@ def test_plausible_ranges(harvest):
     assert harvest["tmean_remplissage"].between(5, 25).all()
     assert (harvest["prec_printemps"] >= 0).all()
     assert harvest["swi_remplissage"].between(-0.1, 1.5).all()
+
+
+def test_daily_indicators_keep_missing_values_missing():
+    """Une température ou un SWI manquant ne doit pas devenir « 0 jour chaud » ou « 0 jour sec »."""
+    from atlas.weather import HOT_THRESHOLDS, daily_indicators
+
+    df = pd.DataFrame({"LAMBX": [1, 1, 1], "LAMBY": [1, 1, 1], "date": pd.date_range("2003-08-01", periods=3),
+                       "TINF_H": [18.0, np.nan, 20.0], "TSUP_H": [36.0, np.nan, 25.0], "tmin_next": [19.0, 20.0, 18.0],
+                       "PRELIQ": [0.0, 0.0, 1.0], "PRENEI": [0.0, 0.0, 0.0], "ETP": [6.0, 6.0, 4.0],
+                       "SWI": [0.2, np.nan, 0.6], "WG_RACINE": [0.1, 0.1, 0.2], "T": [27.0, np.nan, 22.5]})
+    out = daily_indicators(df)
+    for b in HOT_THRESHOLDS:
+        assert out[f"hot_{b}"].iloc[0] == 1.0 and np.isnan(out[f"hot_{b}"].iloc[1]) and out[f"hot_{b}"].iloc[2] == 0.0
+    assert out.swi_dry.iloc[0] == 1.0 and np.isnan(out.swi_dry.iloc[1]) and out.swi_dry.iloc[2] == 0.0
+    assert np.isnan(out.swi_deficit.iloc[1])

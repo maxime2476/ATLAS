@@ -92,6 +92,7 @@ set.seed(123)
 R <- 300
 rej <- c(cluster_dep = 0, conley_200 = 0, wcr_annee = 0)
 n_used <- 0
+con_fixed <- logical(0); con_rej <- logical(0)
 for (r in seq_len(R)) {
   perm <- sample(years)
   while (any(perm == years)) perm <- sample(years)
@@ -100,8 +101,17 @@ for (r in seq_len(R)) {
   sim <- sim[!is.na(sim$x_placebo), ]     # paires absentes l'année permutée
   m <- fit(sim, c("swi_ja", "x_placebo"), y = "ecart_log")
   p_dep <- one_sided_right(coeftable(m, vcov = ~dep_code)["x_placebo", ])
-  v_con <- suppressWarnings(vcov_conley(m, lat = ~lat_centroide, lon = ~lon_centroide, cutoff = CONLEY_KM))
+  # Comme dans summarise_term (R/common.R), on trace les matrices de Conley « corrigées » par fixest.
+  fixed <- FALSE
+  v_con <- withCallingHandlers(
+    vcov_conley(m, lat = ~lat_centroide, lon = ~lon_centroide, cutoff = CONLEY_KM),
+    warning = function(w) {
+      if (grepl("positive definite", conditionMessage(w))) fixed <<- TRUE
+      invokeRestart("muffleWarning")
+    })
   p_con <- one_sided_right(coeftable(m, vcov = v_con)["x_placebo", ])
+  con_fixed <- c(con_fixed, fixed)
+  con_rej <- c(con_rej, p_con < 0.05)
   p_wcr <- 1 - wcr_pvalue(sim, "ecart_log", "x_placebo", "swi_ja", c("dep_code", "annee"), "annee",
                           "surface_ref_ha", B = 399, seed = r)$p_left
   rej <- rej + (c(p_dep, p_con, p_wcr) < 0.05)
@@ -110,5 +120,12 @@ for (r in seq_len(R)) {
 size <- data.frame(test = "Q1-H1 (unilatéral à droite)", inference = names(rej), taille_5pct = as.numeric(rej) / R,
                    R = R, B = 399, n_moyen = n_used / R)
 write.csv(size, "reports/tables/phase4bis_q1_taille.csv", row.names = FALSE)
+# Taille de Conley selon que fixest a dû « corriger » la matrice (non définie positive) ou non.
+con <- data.frame(matrices = c("toutes", "définies positives", "corrigées par fixest"),
+                  n = c(R, sum(!con_fixed), sum(con_fixed)),
+                  taille_5pct = c(mean(con_rej), mean(con_rej[!con_fixed]), mean(con_rej[con_fixed])))
+stopifnot(abs(con$taille_5pct[1] - size$taille_5pct[size$inference == "conley_200"]) < 1e-12)
+write.csv(con, "reports/tables/phase4bis_q1_taille_conley.csv", row.names = FALSE)
+print(con, row.names = FALSE)
 cat("\nTaille du test H1 sous H0 (placebo) :\n")
 print(size, row.names = FALSE)

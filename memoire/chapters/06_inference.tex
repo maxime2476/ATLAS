@@ -62,7 +62,7 @@ Three limits should be kept in mind. The outcome stays fixed, and the placebos a
 \begin{threeparttable}
 {\setlength{\tabcolsep}{4pt}\input{tables/sizes}}
 \begin{tablenotes}\footnotesize
-\item ``Years'' is the number of clusters for the bootstrap. One-sided tests are those of the main hypotheses of phase 4 bis. Clustering by year, two-way clustering (department and year) and Driscoll--Kraay (fixest defaults) were added later, on the same placebo draws as the other columns.
+\item ``Years'' is the number of clusters for the bootstrap. One-sided tests are those of the main hypotheses of phase 4 bis. Clustering by year, two-way clustering (department and year) and Driscoll--Kraay (fixest defaults) were added later, on the same placebo draws as the other columns. For the maize gap, \texttt{fixest} had to correct a Conley matrix that was not positive definite in \ConleyFixedN{} of the 300 draws; on the other draws alone, the size of the Conley test is \ConleySizeDp\,\%.
 \end{tablenotes}
 \end{threeparttable}
 \end{table}

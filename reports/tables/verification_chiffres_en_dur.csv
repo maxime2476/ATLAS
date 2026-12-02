@@ -187,7 +187,7 @@ C_deviations.tex,"double machine learning within 15\,\%",règle de lecture du DM
 03_data.tex,,,,,C,47.0,2010,année ou période,":  {} departments. The threshold is fixed on 2010--2012, inside the estimation"
 03_data.tex,,,,,C,47.0,2012,année ou période,"departments. The threshold is fixed on 2010--2012, inside the estimation period;"
 03_data.tex,,,,,C,47.0,1,"constante de conception, unité ou ordinal","ents whose irrigated maize series has status~1, the best. This status is only"
-03_data.tex,,,,,C,47.0,2025,année ou période,"s is only published for recent years, so the 2025 status is applied to the whol"
+03_data.tex,,,,,C,47.0,2025,année ou période,"d for the latest year of the release, so the 2025 status, itself from a provisi"
 03_data.tex,,,,,C,52.0,38,compte du plan (contrôlé en partie B),{The maize population (38 departments where irrigated a
 03_data.tex,,,,,C,52.0,"1,000","constante de conception, unité ou ordinal","nd rainfed grain maize each covered at least 1,000~ha on average over 2010--2012"
 03_data.tex,,,,,C,52.0,2010,année ou période,"ch covered at least 1,000~ha on average over 2010--2012) and the main sample (1"
@@ -197,6 +197,10 @@ C_deviations.tex,"double machine learning within 15\,\%",règle de lecture du DM
 03_data.tex,,,,,C,52.0,2026,année ou période,". Boundaries: IGN, ADMIN EXPRESS COG CARTO 2026, simplified to 800~m; Lambert"
 03_data.tex,,,,,C,52.0,800,"constante de conception, unité ou ordinal","ADMIN EXPRESS COG CARTO 2026, simplified to 800~m; Lambert 93.}"
 03_data.tex,,,,,C,52.0,93,"identifiant, version, licence ou code","COG CARTO 2026, simplified to 800~m; Lambert 93.}"
+03_data.tex,,,,,C,56.0,2004,année ou période,"area, as for rainfed maize in the Allier in 2004--2006 (7,006 to 8,247~ha), wh"
+03_data.tex,,,,,C,56.0,2006,année ou période,"as for rainfed maize in the Allier in 2004--2006 (7,006 to 8,247~ha), where it"
+03_data.tex,,,,,C,56.0,"7,006",à examiner,"r rainfed maize in the Allier in 2004--2006 (7,006 to 8,247~ha), where it stands"
+03_data.tex,,,,,C,56.0,"8,247",à examiner,"maize in the Allier in 2004--2006 (7,006 to 8,247~ha), where it stands for a mi"
 03_data.tex,,,,,C,58.0,2010,année ou période,"ft wheat'' below), the SAA long series cover 2010--2025. Over 1959--2009, I use"
 03_data.tex,,,,,C,58.0,2025,année ou période,"at'' below), the SAA long series cover 2010--2025. Over 1959--2009, I use the R"
 03_data.tex,,,,,C,58.0,1959,année ou période,", the SAA long series cover 2010--2025. Over 1959--2009, I use the RAW version"
@@ -407,7 +411,7 @@ C_deviations.tex,"double machine learning within 15\,\%",règle de lecture du DM
 05_strategy.tex,,,,,C,96.0,2025,année ou période,"eady estimated a version of model~  on 2010--2025, with department-wide weather."
 05_strategy.tex,,,,,C,96.0,2000,année ou période,her. What had never been used were the years 2000--2009. The plan therefore des
 05_strategy.tex,,,,,C,96.0,2009,année ou période,hat had never been used were the years 2000--2009. The plan therefore designate
-05_strategy.tex,,,,,C,98.0,2008,année ou période,s (R11--R14) and the robustness check with a 2008 mask of maize parcel blocks.
+05_strategy.tex,,,,,C,98.0,2008,année ou période,"ers, four extra wheat checks (R11--R14), the 2008 mask of maize parcel blocks,"
 06_inference.tex,,,,,C,8.0,4,"constante de conception, unité ou ordinal",The first estimation phase (phase 4) studied wheat over 2010--202
 06_inference.tex,,,,,C,8.0,2010,année ou période,stimation phase (phase 4) studied wheat over 2010--2025. Heat during grain fill
 06_inference.tex,,,,,C,8.0,2025,année ou période,ion phase (phase 4) studied wheat over 2010--2025. Heat during grain filling wa
@@ -434,6 +438,7 @@ C_deviations.tex,"double machine learning within 15\,\%",règle de lecture du DM
 06_inference.tex,,,,,C,51.0,1,"constante de conception, unité ou ordinal","pecific loadings, plus a department-level AR(1) component, and no true effec"
 06_inference.tex,,,,,C,55.0,5,"constante de conception, unité ou ordinal","the share of false rejections at the nominal 5\,\"
 06_inference.tex,,,,,C,65.0,4,"constante de conception, unité ou ordinal","ts are those of the main hypotheses of phase 4 bis. Clustering by year, two-"
+06_inference.tex,,,,,C,65.0,300,compte du plan (contrôlé en partie B),that was not positive definite in  {} of the 300 draws; on the other draws alo
 06_inference.tex,,,,,C,72.0,2010,année ou période,a true effect to the placebo for wheat over 2010--2025. With a true effect of
 06_inference.tex,,,,,C,72.0,2025,année ou période,e effect to the placebo for wheat over 2010--2025. With a true effect of $-1.5$
 06_inference.tex,,,,,C,72.0,1.5,contrôlé (partie B),"eat over 2010--2025. With a true effect of $-1.5$\,\"

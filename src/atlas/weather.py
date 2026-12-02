@@ -55,11 +55,12 @@ def daily_indicators(df: pd.DataFrame) -> pd.DataFrame:
     for b in DD_THRESHOLDS:
         out[f"dd_{b}"] = double_sine(tmin, tmax, tmin_next, b)
     for b in HOT_THRESHOLDS:
-        out[f"hot_{b}"] = (tmax > b).astype(float)
+        out[f"hot_{b}"] = np.where(np.isnan(tmax), np.nan, tmax > b)   # une valeur manquante reste manquante
     out["prec"] = df["PRELIQ"] + df["PRENEI"]
     out["etp"] = df["ETP"]
     out["swi"] = df["SWI"]
-    out["swi_dry"] = (df["SWI"] < SWI_DRY).astype(float)
+    swi = df["SWI"].to_numpy(float)
+    out["swi_dry"] = np.where(np.isnan(swi), np.nan, swi < SWI_DRY)
     out["swi_deficit"] = np.maximum(0.0, SWI_DRY - df["SWI"])
     out["wg_racine"] = df["WG_RACINE"]
     out["tmin"], out["tmax"], out["tmean"] = tmin, tmax, df["T"]

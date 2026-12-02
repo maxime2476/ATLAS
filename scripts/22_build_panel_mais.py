@@ -67,7 +67,9 @@ def main() -> None:
     n_all = len(y)
     y = y[y["dep_code"].isin(pop)]
     ctl = [("rendements (2000-2025, deux modalités) -> population de 38 départements", n_all, len(y))]
-    # Valeurs inexploitables : rendement manquant ou nul (surface nulle), ex. Jura 2016 et 2018 en irrigué.
+    # Valeurs inexploitables : rendement manquant ou nul. Un rendement nul n'est pas une récolte perdue : il va avec une
+    # surface nulle (ex. Jura 2016 et 2018 en irrigué) ou code une valeur manquante malgré une surface déclarée
+    # (Allier 2004-2006 en non irrigué, 7 006 à 8 247 ha).
     bad = y["rendement_q_ha"].isna() | (y["rendement_q_ha"] <= 0)
     ctl.append(("retrait des rendements manquants ou nuls", len(y), int(len(y) - bad.sum())))
     removed = y[bad][["dep_code", "annee", "modalite"]].values.tolist()
